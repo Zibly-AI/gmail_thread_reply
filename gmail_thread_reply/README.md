@@ -1,3 +1,5 @@
+Code used for Zibly AI (https://www.zibly.ai)
+
 Gmail Threaded Reply Helper (with EML fallback)
 
 Overview
